@@ -29,6 +29,8 @@ export const projects = pgTable("projects", {
   description: text("description").notNull(),
   imageUrl: text("image_url").notNull(),
   featured: boolean("featured").default(false),
+  gallery: text("gallery").array(), // Array of image URLs
+  story: text("story"), // Long form project story/process
 });
 
 export const insertProjectSchema = createInsertSchema(projects).omit({ id: true });

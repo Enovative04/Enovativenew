@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useProjects } from "@/hooks/use-projects";
 import { Loader2 } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Work() {
   const { data: projects, isLoading } = useProjects();
@@ -29,7 +30,7 @@ export default function Work() {
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20">
               {projects?.map((project) => (
-                <div key={project.id} className="group cursor-pointer">
+                <Link key={project.id} href={`/work/${project.id}`} className="group cursor-pointer">
                   <div className="relative overflow-hidden rounded-xl aspect-[4/3] mb-8 shadow-sm group-hover:shadow-xl transition-all duration-300">
                      {/* Unsplash image placeholder logic if empty */}
                     <div className="absolute inset-0 bg-gray-200 animate-pulse" />
@@ -51,7 +52,7 @@ export default function Work() {
                       {project.description}
                     </p>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           )}

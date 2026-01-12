@@ -14,6 +14,8 @@ import Contact from "@/pages/Contact";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 
+import ProjectDetail from "@/pages/ProjectDetail";
+
 function Router() {
   return (
     <div className="flex flex-col min-h-screen">
@@ -24,6 +26,7 @@ function Router() {
           <Route path="/about" component={About} />
           <Route path="/services" component={Services} />
           <Route path="/work" component={Work} />
+          <Route path="/work/:id" component={ProjectDetail} />
           <Route path="/insights" component={Insights} />
           <Route path="/insights/:slug" component={Insights} />
           <Route path="/contact" component={Contact} />
