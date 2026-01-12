@@ -6,6 +6,8 @@ import { useState, useEffect } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { motion, AnimatePresence } from "framer-motion";
 
+import Enovative_INC_new_logo from "@assets/Enovative-INC-new-logo.png";
+
 export function Navigation() {
   const [location] = useLocation();
   const [isOpen, setIsOpen] = useState(false);
@@ -35,7 +37,7 @@ export function Navigation() {
       <nav className="fixed top-0 left-0 right-0 z-[100] px-6 py-6 flex items-center justify-between pointer-events-none">
         <Link href="/" className="flex items-center gap-3 group pointer-events-auto">
           <img 
-            src={logo} 
+            src={Enovative_INC_new_logo} 
             alt="Enovative INC" 
             className="h-10 w-auto rounded-sm" 
           />
@@ -55,7 +57,6 @@ export function Navigation() {
           </button>
         </div>
       </nav>
-
       <AnimatePresence>
         {isOpen && (
           <motion.div 
