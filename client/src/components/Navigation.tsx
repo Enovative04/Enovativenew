@@ -68,7 +68,7 @@ export function Navigation() {
             <div className="flex items-center justify-between mb-20">
               <Link href="/" className="flex items-center gap-3">
                 <img 
-                  src={logo} 
+                  src={Enovative_INC_new_logo} 
                   alt="Enovative INC" 
                   className="h-10 w-auto rounded-sm" 
                 />
