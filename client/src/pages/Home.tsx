@@ -32,7 +32,7 @@ export default function Home() {
                 </button>
               </Link>
               <Link href="/work">
-                <button className="px-8 py-4 bg-white text-foreground border border-border rounded-full font-semibold text-lg hover:bg-gray-50 transition-all hover:-translate-y-0.5">
+                <button className="px-8 py-4 border border-border rounded-full font-semibold text-lg hover:bg-gray-50 transition-all hover:-translate-y-0.5 bg-[#f2f0e9] text-[#1a1a1a]">
                   View Selected Work
                 </button>
               </Link>
