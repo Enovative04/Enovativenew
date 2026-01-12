@@ -1,0 +1,223 @@
+Build a modern, high-end agency website for a brand called Enovative INC.
+
+This website must feel professional, minimal, premium, structured, and intentional, with zero weirdness, zero abstract art experiments, zero playful chaos.
+The visual and interaction reference must be 100% aligned with vmv.studio, and not inspired by random agency trends.
+
+1. CORE BRAND CONTEXT (DO NOT IGNORE)
+
+Brand name: Enovative INC
+Type: Creative, marketing, branding, and systems agency
+Audience:
+Founders, business owners, startups, ministries, and growing brands that are overwhelmed, unclear, or inconsistent, and want clarity, structure, and execution.
+
+Positioning:
+Enovative INC helps brands clarify their message, build strong identities, and create systems that scale, not noise, not hype, not gimmicks.
+
+Brand personality:
+
+Calm
+
+Intelligent
+
+Structured
+
+Confident
+
+Premium
+
+Trustworthy
+
+Strategic
+
+Modern but timeless
+
+Avoid playful, childish, chaotic, or experimental tones.
+
+2. STYLE & DESIGN RULES (VERY IMPORTANT)
+Primary Reference
+
+Use https://www.vmv.studio/
+ as the ONLY visual and structural reference.
+
+This means:
+
+Clean layouts
+
+Strong typographic hierarchy
+
+Large white space
+
+Neutral colors
+
+Smooth but subtle animations
+
+No bright colors unless used minimally
+
+No gradients unless extremely subtle
+
+No blobs, no abstract shapes, no unnecessary motion
+
+Design principle:
+Quiet confidence. If something feels loud, remove it.
+
+3. COLOR & TYPOGRAPHY DIRECTION
+Colors
+
+Black
+
+White
+
+Soft off-white
+
+Neutral gray
+
+Optional muted accent (only one)
+
+No neon, no vibrant palettes.
+
+Typography
+
+Use a modern sans-serif similar to Inter, Neue Haas, or Helvetica Now
+
+Strong use of font weights
+
+Clear contrast between headings, subheadings, and body text
+
+Large headlines, restrained body copy
+
+4. WEBSITE STRUCTURE (MANDATORY)
+Pages to build:
+
+Home
+
+About
+
+Services
+
+Work (Portfolio)
+
+Insights or Journal
+
+Contact
+
+5. PAGE-BY-PAGE INSTRUCTIONS
+HOME PAGE
+
+Full-width hero section
+
+Clear value proposition in one strong sentence
+
+Short supporting line explaining who Enovative INC is for
+
+Minimal call-to-action button
+
+Sections:
+
+What we do (clarity, branding, systems, execution)
+
+Our approach (strategy first, design second, systems always)
+
+Selected work preview
+
+Simple credibility section
+
+Call to action
+
+No long paragraphs. Keep copy sharp and intentional.
+
+ABOUT PAGE
+
+Story of Enovative INC
+
+Philosophy and values
+
+Emphasis on clarity, structure, and long-term thinking
+
+Avoid ego driven language
+
+SERVICES PAGE
+
+Present services in a structured, strategic way, not a list dump.
+
+Services may include:
+
+Brand strategy
+
+Brand identity
+
+Marketing systems
+
+Creative direction
+
+Design and execution
+
+Each service should explain outcome, not just deliverables.
+
+WORK / PORTFOLIO PAGE
+
+Grid layout similar to VMV Studio
+
+Minimal thumbnails
+
+Project name, category, short description
+
+Clean hover interactions
+
+No mockups overload.
+
+INSIGHTS / JOURNAL
+
+Minimal blog layout
+
+Focus on strategy, branding, clarity, systems, growth
+
+Typography-driven design
+
+CONTACT PAGE
+
+Simple form
+
+Strong closing statement
+
+Emphasize intentional partnerships, not everyone
+
+6. INTERACTIONS & ANIMATION
+
+Smooth scrolling
+
+Subtle fade-in animations
+
+No bouncing, no spinning, no gimmicks
+
+Animations should feel expensive and restrained
+
+7. TECHNICAL REQUIREMENTS
+
+Use modern HTML, CSS, and JavaScript
+
+Mobile-first responsive design
+
+Clean folder structure
+
+Semantic HTML
+
+Accessibility best practices
+
+Performance optimized
+
+8. FINAL CHECK BEFORE OUTPUT
+
+Before generating code, verify:
+
+The site looks like it belongs next to vmv.studio without copying it
+
+No experimental visuals
+
+No unnecessary components
+
+Everything feels intentional
+
+If something feels trendy, remove it.
+
+Output:
+Generate the full website code with clean structure and comments explaining sections.
