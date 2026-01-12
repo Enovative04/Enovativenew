@@ -149,7 +149,7 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-32 bg-foreground text-background text-center px-6">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-6 text-[#f0f0e8]">
+          <h2 className="text-4xl md:text-5xl font-display font-bold mb-6 text-[#f0efe7]">
             Ready to define your brand?
           </h2>
           <p className="text-xl text-gray-400 mb-10 leading-relaxed">
