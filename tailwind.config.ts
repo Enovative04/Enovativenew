@@ -83,9 +83,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["'Manrope'", "sans-serif"],
-        display: ["'Playfair Display'", "serif"],
-        serif: ["'Playfair Display'", "serif"],
+        sans: ["'Inter'", "sans-serif"],
+        display: ["'Inter'", "sans-serif"],
+        serif: ["'Inter'", "sans-serif"],
         mono: ["var(--font-mono)"],
       },
       keyframes: {
