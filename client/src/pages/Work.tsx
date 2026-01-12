@@ -11,7 +11,7 @@ export default function Work() {
     <div className="min-h-screen bg-background font-sans text-foreground">
       <Navigation />
       
-      <div className="pt-32 pb-20 px-6 bg-white border-b border-border/50">
+      <div className="pt-32 pb-20 px-6 bg-white dark:bg-card border-b border-border/50">
         <div className="max-w-4xl mx-auto animate-fade-in">
           <SectionHeader title="Selected Work" subtitle="Our Portfolio" />
           <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl">
