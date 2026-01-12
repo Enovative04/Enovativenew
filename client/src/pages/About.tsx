@@ -8,10 +8,10 @@ export default function About() {
     <div className="min-h-screen bg-background font-sans text-foreground">
       <Navigation />
       
-      <div className="pt-32 pb-20 px-6 bg-white border-b border-border/50">
+      <div className="pt-32 pb-20 px-6 bg-background border-b border-border/50">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
           <span className="text-primary font-semibold tracking-wider uppercase mb-4 block">Our Story</span>
-          <h1 className="text-5xl md:text-7xl font-display font-bold mb-8">
+          <h1 className="text-5xl md:text-7xl font-bold mb-8">
             Built on Purpose.
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">

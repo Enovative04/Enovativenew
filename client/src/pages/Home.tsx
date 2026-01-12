@@ -46,17 +46,17 @@ export default function Home() {
       </section>
 
       {/* Philosophy Section */}
-      <section className="py-24 bg-white border-y border-border/50">
+      <section className="py-24 bg-[#1A1A1A] text-[#F5F5F5] border-y border-white/5">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
               <SectionHeader title="Clarity is Power" subtitle="Our Philosophy" />
-              <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
+              <p className="text-lg text-[#F5F5F5]/70 mb-6 leading-relaxed no-hover-teal">
                 In a saturated market, the clearest message wins. We don't just design pretty websites; we build strategic systems that communicate your value instantly.
               </p>
               <ul className="space-y-4 mt-8">
                 {["Data-Driven Strategy", "Minimalist Aesthetics", "Conversion-Focused UX"].map((item) => (
-                  <li key={item} className="flex items-center text-foreground font-medium">
+                  <li key={item} className="flex items-center text-[#F5F5F5] font-medium no-hover-teal">
                     <div className="w-2 h-2 bg-primary rounded-full mr-4" />
                     {item}
                   </li>
@@ -66,10 +66,10 @@ export default function Home() {
             <div className="relative">
               {/* Abstract visual representation of structure */}
               <div className="grid grid-cols-2 gap-4">
-                <div className="h-64 bg-gray-100 rounded-2xl"></div>
+                <div className="h-64 bg-white/5 rounded-2xl"></div>
                 <div className="h-48 bg-primary/10 rounded-2xl mt-16"></div>
-                <div className="h-48 bg-foreground rounded-2xl -mt-16"></div>
-                <div className="h-64 bg-gray-200 rounded-2xl"></div>
+                <div className="h-48 bg-white/10 rounded-2xl -mt-16"></div>
+                <div className="h-64 bg-white/5 rounded-2xl"></div>
               </div>
             </div>
           </div>
@@ -105,7 +105,7 @@ export default function Home() {
       </section>
 
       {/* Selected Work Preview */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex justify-between items-end mb-16">
             <SectionHeader title="Selected Work" subtitle="Our Portfolio" />
@@ -117,7 +117,7 @@ export default function Home() {
           {isLoading ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {[1, 2].map(i => (
-                <div key={i} className="h-96 bg-gray-100 rounded-xl animate-pulse" />
+                <div key={i} className="h-96 bg-muted rounded-xl animate-pulse" />
               ))}
             </div>
           ) : (
@@ -125,8 +125,8 @@ export default function Home() {
               {projects?.slice(0, 2).map((project) => (
                 <Link key={project.id} href={`/work`} className="group block">
                   <div className="relative overflow-hidden rounded-xl aspect-[4/3] mb-6">
-                    {/* Unsplash image placeholder logic */}
-                    <div className="absolute inset-0 bg-gray-200 animate-pulse" /> 
+                    {/* Image placeholder logic */}
+                    <div className="absolute inset-0 bg-muted animate-pulse" /> 
                     <img 
                       src={project.imageUrl} 
                       alt={project.title} 
@@ -134,7 +134,7 @@ export default function Home() {
                     />
                     <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors duration-300" />
                   </div>
-                  <h3 className="text-2xl font-display font-bold mb-2 group-hover:text-primary transition-colors">
+                  <h3 className="text-2xl font-bold mb-2 transition-colors">
                     {project.title}
                   </h3>
                   <p className="text-muted-foreground">{project.category}</p>
