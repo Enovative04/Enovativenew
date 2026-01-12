@@ -55,21 +55,21 @@ export default function About() {
         </div>
       </section>
 
-      <section className="py-24 bg-foreground text-background px-6">
+      <section className="py-24 bg-background text-foreground px-6">
         <div className="max-w-7xl mx-auto text-center">
           <SectionHeader title="Our Values" subtitle="What Drives Us" alignment="center" />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-16 text-left">
-            <div className="p-8 border border-white/10 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors">
-              <h3 className="text-2xl font-display font-bold mb-4 text-white">Excellence</h3>
-              <p className="text-gray-400">We don't settle for "good enough." Every project is an opportunity to set a new standard.</p>
+            <div className="p-8 border border-border rounded-2xl bg-card hover:bg-accent/50 transition-colors">
+              <h3 className="text-2xl font-display font-bold mb-4 text-foreground">Excellence</h3>
+              <p className="text-muted-foreground">We don't settle for "good enough." Every project is an opportunity to set a new standard.</p>
             </div>
-            <div className="p-8 border border-white/10 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors">
-              <h3 className="text-2xl font-display font-bold mb-4 text-white">Integrity</h3>
-              <p className="text-gray-400">We are transparent, honest, and committed to doing what's right for our clients.</p>
+            <div className="p-8 border border-border rounded-2xl bg-card hover:bg-accent/50 transition-colors">
+              <h3 className="text-2xl font-display font-bold mb-4 text-foreground">Integrity</h3>
+              <p className="text-muted-foreground">We are transparent, honest, and committed to doing what's right for our clients.</p>
             </div>
-            <div className="p-8 border border-white/10 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors">
-              <h3 className="text-2xl font-display font-bold mb-4 text-white">Innovation</h3>
-              <p className="text-gray-400">We constantly explore new technologies and strategies to keep our clients ahead.</p>
+            <div className="p-8 border border-border rounded-2xl bg-card hover:bg-accent/50 transition-colors">
+              <h3 className="text-2xl font-display font-bold mb-4 text-foreground">Innovation</h3>
+              <p className="text-muted-foreground">We constantly explore new technologies and strategies to keep our clients ahead.</p>
             </div>
           </div>
         </div>
