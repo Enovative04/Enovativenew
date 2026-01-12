@@ -1,5 +1,4 @@
 import { Navigation } from "@/components/Navigation";
-import { Footer } from "@/components/Footer";
 import { SectionHeader } from "@/components/SectionHeader";
 import { CheckCircle2 } from "lucide-react";
 
@@ -76,7 +75,6 @@ export default function About() {
         </div>
       </section>
 
-      <Footer />
     </div>
   );
 }

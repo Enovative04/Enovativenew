@@ -58,8 +58,6 @@ export default function Insights() {
           )}
         </div>
       </section>
-
-      <Footer />
     </div>
   );
 }

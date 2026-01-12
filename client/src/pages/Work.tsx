@@ -63,8 +63,6 @@ export default function Work() {
           )}
         </div>
       </section>
-
-      <Footer />
     </div>
   );
 }
