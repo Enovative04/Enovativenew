@@ -33,3 +33,7 @@ outputType = "webview"
 [[ports]]
 localPort = 5000
 externalPort = 80
+
+[deployment]
+run = ["sh", "-c", 'bash -c printf "%s\n\n%s" "$0" "$1"']
+deploymentTarget = "cloudrun"

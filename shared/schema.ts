@@ -35,6 +35,7 @@ export const projects = pgTable("projects", {
 
 export const insertProjectSchema = createInsertSchema(projects).omit({ id: true });
 export type Project = typeof projects.$inferSelect;
+export type InsertProject = z.infer<typeof insertProjectSchema>;
 
 // === INSIGHTS (Blog/Journal) ===
 export const posts = pgTable("posts", {
@@ -48,3 +49,4 @@ export const posts = pgTable("posts", {
 
 export const insertPostSchema = createInsertSchema(posts).omit({ id: true });
 export type Post = typeof posts.$inferSelect;
+export type InsertPost = z.infer<typeof insertPostSchema>;
