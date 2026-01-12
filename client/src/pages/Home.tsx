@@ -19,7 +19,7 @@ export default function Home() {
             <span className="text-primary font-semibold tracking-wider uppercase mb-6 block">
               Strategic Branding & Digital Systems
             </span>
-            <h1 className="text-6xl md:text-8xl font-display font-bold leading-[1.1] mb-8 text-foreground">
+            <h1 className="text-6xl md:text-8xl font-display font-bold leading-[1.1] mb-8 text-[#1a1a1a]">
               Be Heard <span className="italic text-[#0b817b]">Clearly.</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-2xl mb-10">If your business is not being chosen, it's not because you are bad. It's because people are not hearing you clearly.</p>
