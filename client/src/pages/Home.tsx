@@ -42,17 +42,17 @@ export default function Home() {
         <div className="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-gray-100 to-transparent -z-10 hidden lg:block" />
       </section>
       {/* Philosophy Section */}
-      <section className="py-24 border-y border-white/5 text-[#f2f0e9] bg-[#f2f0e9]">
+      <section className="py-24 border-y border-white/5 text-[#f2f0e9] bg-[#f2f0e9] dark:bg-card dark:border-border/50">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
               <SectionHeader title="Clarity is Power" subtitle="Our Philosophy" />
-              <p className="text-lg mb-6 leading-relaxed no-hover-teal text-[#1a1a1a]">
+              <p className="text-lg mb-6 leading-relaxed no-hover-teal text-[#1a1a1a] dark:text-foreground">
                 In a saturated market, the clearest message wins. We don't just design pretty websites; we build strategic systems that communicate your value instantly.
               </p>
               <ul className="space-y-4 mt-8">
                 {["Data-Driven Strategy", "Minimalist Aesthetics", "Conversion-Focused UX"].map((item) => (
-                  <li key={item} className="flex items-center font-medium no-hover-teal text-[#1a1a1a]">
+                  <li key={item} className="flex items-center font-medium no-hover-teal text-[#1a1a1a] dark:text-foreground">
                     <div className="w-2 h-2 bg-primary rounded-full mr-4" />
                     {item}
                   </li>
