@@ -11,18 +11,27 @@ import Work from "@/pages/Work";
 import Insights from "@/pages/Insights";
 import Contact from "@/pages/Contact";
 
+import { Navigation } from "@/components/Navigation";
+import { Footer } from "@/components/Footer";
+
 function Router() {
   return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/about" component={About} />
-      <Route path="/services" component={Services} />
-      <Route path="/work" component={Work} />
-      <Route path="/insights" component={Insights} />
-      <Route path="/insights/:slug" component={Insights} /> {/* Simplified for now, reuse Insights layout or make Detail page */}
-      <Route path="/contact" component={Contact} />
-      <Route component={NotFound} />
-    </Switch>
+    <div className="flex flex-col min-h-screen">
+      <Navigation />
+      <main className="flex-1">
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/about" component={About} />
+          <Route path="/services" component={Services} />
+          <Route path="/work" component={Work} />
+          <Route path="/insights" component={Insights} />
+          <Route path="/insights/:slug" component={Insights} />
+          <Route path="/contact" component={Contact} />
+          <Route component={NotFound} />
+        </Switch>
+      </main>
+      <Footer />
+    </div>
   );
 }
 
