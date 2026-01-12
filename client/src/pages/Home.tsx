@@ -12,7 +12,6 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background font-sans text-foreground">
       <Navigation />
-      
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6 overflow-hidden">
         <div className="max-w-7xl mx-auto relative z-10">
@@ -21,7 +20,7 @@ export default function Home() {
               Strategic Branding & Digital Systems
             </span>
             <h1 className="text-6xl md:text-8xl font-display font-bold leading-[1.1] mb-8 text-foreground">
-              Be Heard <span className="text-primary italic">Clearly.</span>
+              Be Heard <span className="italic text-[#0b817b]">Clearly.</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-2xl mb-10">
               We help ambitious brands cut through the noise with clarity, credibility, and consistency.
@@ -44,7 +43,6 @@ export default function Home() {
         {/* Abstract Background Element */}
         <div className="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-gray-100 to-transparent -z-10 hidden lg:block" />
       </section>
-
       {/* Philosophy Section */}
       <section className="py-24 bg-[#1A1A1A] text-[#F5F5F5] border-y border-white/5">
         <div className="max-w-7xl mx-auto px-6">
@@ -75,7 +73,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Services Section */}
       <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
@@ -103,7 +100,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Selected Work Preview */}
       <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-6">
@@ -150,7 +146,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* CTA Section */}
       <section className="py-32 bg-foreground text-background text-center px-6">
         <div className="max-w-3xl mx-auto">
@@ -167,7 +162,6 @@ export default function Home() {
           </Link>
         </div>
       </section>
-
     </div>
   );
 }
