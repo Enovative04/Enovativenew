@@ -64,7 +64,7 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="h-64 rounded-2xl bg-[#202020]"></div>
                 <div className="h-48 bg-primary/10 rounded-2xl mt-16"></div>
-                <div className="h-48 bg-white/10 rounded-2xl -mt-16"></div>
+                <div className="h-48 rounded-2xl -mt-16 bg-[#1a1a1ac7]"></div>
                 <div className="h-64 bg-white/5 rounded-2xl"></div>
               </div>
             </div>
