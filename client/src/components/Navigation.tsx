@@ -39,7 +39,7 @@ export function Navigation() {
           <img 
             src={Enovative_INC_new_logo} 
             alt="Enovative INC" 
-            className="h-10 w-auto rounded-sm" 
+            className="h-[50px] w-auto rounded-sm" 
           />
           <span className="font-extrabold text-xl tracking-tighter hidden sm:block">
             ENOVATIVE. — INC
@@ -70,7 +70,7 @@ export function Navigation() {
                 <img 
                   src={Enovative_INC_new_logo} 
                   alt="Enovative INC" 
-                  className="h-10 w-auto rounded-sm" 
+                  className="h-[50px] w-auto rounded-sm" 
                 />
                 <span className="font-extrabold text-xl tracking-tighter">
                   ENOVATIVE. — INC
