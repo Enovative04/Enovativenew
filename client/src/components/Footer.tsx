@@ -1,49 +1,72 @@
 import { Link } from "wouter";
-import logo from "@assets/WhatsApp_Image_2026-01-12_at_17.40.53_1768232484262.jpeg";
+import { ArrowUpRight } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-foreground text-background py-16">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
-        <div className="md:col-span-1">
-          <Link href="/" className="flex items-center gap-2 mb-6">
-            <img src={logo} alt="Enovative INC" className="h-8 w-auto grayscale brightness-200" />
-            <span className="font-display font-bold text-lg">Enovative INC</span>
-          </Link>
-          <p className="text-gray-400 text-sm leading-relaxed">
-            Helping brands find clarity, build credibility, and maintain consistency in a noisy world.
-          </p>
+    <footer className="bg-background border-t border-border/40 py-20 px-6">
+      <div className="max-w-7xl mx-auto space-y-20">
+        {/* Contact section */}
+        <div className="flex flex-col md:flex-row justify-between items-start gap-10">
+          <div className="flex-1"></div>
+          <div className="flex-1 space-y-8">
+            <a 
+              href="mailto:create@enovative.inc" 
+              className="text-2xl md:text-3xl font-extrabold tracking-tighter no-hover-teal hover:text-primary flex items-center gap-2 w-fit border-b border-foreground/10 pb-2 transition-all"
+            >
+              create@enovative.inc <ArrowUpRight className="h-6 w-6" />
+            </a>
+            
+            <div className="space-y-1 text-sm md:text-base font-medium leading-relaxed no-hover-teal">
+              <p>Plot 54368, iTowers</p>
+              <p>CBD, Gaborone</p>
+              <p>Botswana</p>
+            </div>
+          </div>
         </div>
 
-        <div>
-          <h4 className="font-display font-semibold text-lg mb-6">Company</h4>
-          <ul className="space-y-4 text-sm text-gray-400">
-            <li><Link href="/about" className="hover:text-primary transition-colors">About Us</Link></li>
-            <li><Link href="/services" className="hover:text-primary transition-colors">Services</Link></li>
-            <li><Link href="/work" className="hover:text-primary transition-colors">Selected Work</Link></li>
-            <li><Link href="/contact" className="hover:text-primary transition-colors">Contact</Link></li>
-          </ul>
+        {/* Links section */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-12 pt-20 border-t border-border/40">
+          <div className="space-y-4">
+            <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">Services</span>
+            <div className="flex flex-col gap-2">
+              <span className="text-sm font-bold tracking-tight no-hover-teal">Brand Strategy</span>
+              <span className="text-sm font-bold tracking-tight no-hover-teal">Brand Identity</span>
+              <span className="text-sm font-bold tracking-tight no-hover-teal">Marketing Systems</span>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">Agency</span>
+            <div className="flex flex-col gap-2">
+              <Link href="/about" className="text-sm font-bold tracking-tight hover:text-primary transition-colors">About</Link>
+              <Link href="/work" className="text-sm font-bold tracking-tight hover:text-primary transition-colors">Work</Link>
+              <Link href="/insights" className="text-sm font-bold tracking-tight hover:text-primary transition-colors">Insights</Link>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">Connect</span>
+            <div className="flex flex-col gap-2">
+              <a href="#" className="text-sm font-bold tracking-tight hover:text-primary transition-colors">LinkedIn</a>
+              <a href="#" className="text-sm font-bold tracking-tight hover:text-primary transition-colors">Instagram</a>
+              <a href="#" className="text-sm font-bold tracking-tight hover:text-primary transition-colors">YouTube</a>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground uppercase">Legal</span>
+            <div className="flex flex-col gap-2 text-xs text-muted-foreground">
+              <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
+              <a href="#" className="hover:text-primary transition-colors">Legal Terms</a>
+            </div>
+          </div>
         </div>
 
-        <div>
-          <h4 className="font-display font-semibold text-lg mb-6">Connect</h4>
-          <ul className="space-y-4 text-sm text-gray-400">
-            <li><a href="#" className="hover:text-primary transition-colors">LinkedIn</a></li>
-            <li><a href="#" className="hover:text-primary transition-colors">Twitter</a></li>
-            <li><a href="#" className="hover:text-primary transition-colors">Instagram</a></li>
-          </ul>
+        {/* Copyright */}
+        <div className="flex justify-between items-center text-[10px] font-bold tracking-widest text-muted-foreground pt-10 border-t border-border/20">
+          <span>© ENOVATIVE — INC. {new Date().getFullYear()}</span>
+          <span className="hidden md:block">LOOK LIKE YOU BELONG™</span>
         </div>
-
-        <div>
-          <h4 className="font-display font-semibold text-lg mb-6">Legal</h4>
-          <ul className="space-y-4 text-sm text-gray-400">
-            <li><a href="#" className="hover:text-primary transition-colors">Privacy Policy</a></li>
-            <li><a href="#" className="hover:text-primary transition-colors">Terms of Service</a></li>
-          </ul>
-        </div>
-      </div>
-      <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-gray-800 text-center text-xs text-gray-500">
-        © {new Date().getFullYear()} Enovative INC. All rights reserved.
       </div>
     </footer>
   );
