@@ -42,7 +42,7 @@ export default function Home() {
         <div className="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-gray-100 to-transparent -z-10 hidden lg:block" />
       </section>
       {/* Philosophy Section */}
-      <section className="py-24 bg-[#1A1A1A] text-[#F5F5F5] border-y border-white/5">
+      <section className="py-24 border-y border-white/5 text-[#f2f0e9] bg-[#f2f0e9]">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
