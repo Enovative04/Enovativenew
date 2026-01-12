@@ -40,16 +40,16 @@
 }
 
 .dark {
-  --background: 0 0% 10%;
-  --foreground: 0 0% 96%;
-  --card: 0 0% 13%;
+  --background: 0 0% 10%; /* Charcoal Black #1A1A1A */
+  --foreground: 0 0% 96%; /* Off White #F5F5F5 */
+  --card: 0 0% 12%;
   --card-foreground: 0 0% 96%;
   --popover: 0 0% 10%;
   --popover-foreground: 0 0% 96%;
   --muted: 0 0% 15%;
-  --muted-foreground: 0 0% 65%;
-  --accent: 180 30% 15%;
-  --accent-foreground: 180 100% 25%;
+  --muted-foreground: 0 0% 70%;
+  --accent: 180 100% 25%;
+  --accent-foreground: 0 0% 100%;
   --border: 0 0% 20%;
   --input: 0 0% 20%;
   --ring: 180 100% 25%;
