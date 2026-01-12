@@ -6,8 +6,8 @@
 
 :root {
   /* HSL format for CSS variables */
-  /* Off-white background */
-  --background: 0 0% 96%; 
+  /* HSL for #f9fafb: 210 20% 98% */
+  --background: 210 20% 98%; 
   /* Charcoal Black foreground */
   --foreground: 0 0% 10%; 
 
