@@ -62,7 +62,7 @@ export default function Home() {
             <div className="relative">
               {/* Abstract visual representation of structure */}
               <div className="grid grid-cols-2 gap-4">
-                <div className="h-64 bg-white/5 rounded-2xl"></div>
+                <div className="h-64 rounded-2xl bg-[#202020]"></div>
                 <div className="h-48 bg-primary/10 rounded-2xl mt-16"></div>
                 <div className="h-48 bg-white/10 rounded-2xl -mt-16"></div>
                 <div className="h-64 bg-white/5 rounded-2xl"></div>
