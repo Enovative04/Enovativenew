@@ -7,7 +7,7 @@ interface SectionHeaderProps {
 export function SectionHeader({ title, subtitle, alignment = "left" }: SectionHeaderProps) {
   return (
     <div className={`mb-12 ${alignment === "center" ? "text-center" : "text-left"}`}>
-      <span className="text-primary text-sm font-semibold tracking-wider uppercase mb-3 block">
+      <span className="text-sm font-semibold tracking-wider uppercase mb-3 block text-[#1a1a1a]">
         {subtitle}
       </span>
       <h2 className="text-4xl md:text-5xl font-display font-bold leading-tight text-[#077d79]">
