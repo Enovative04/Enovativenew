@@ -71,12 +71,12 @@
     @apply font-semibold tracking-tight transition-colors duration-200;
     font-family: 'Inter', sans-serif;
   }
-  p, span, a {
-    @apply transition-colors duration-200;
+  p, span, a, h1, h2, h3, h4, h5, h6 {
+    @apply transition-colors duration-200 hover:text-primary cursor-default;
   }
-  /* Word-level hover effect can be applied via a utility or specialized component */
-  .hover-teal:hover {
-    @apply text-primary cursor-default;
+  /* Specific class if we want to opt-out or for components that handle hover differently */
+  .no-hover-teal {
+    @apply hover:text-current;
   }
 }
 

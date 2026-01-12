@@ -37,7 +37,7 @@ export function Navigation() {
           <img 
             src={logo} 
             alt="Enovative INC" 
-            className="h-10 w-auto rounded-sm invert dark:invert-0" 
+            className="h-10 w-auto rounded-sm" 
           />
           <span className="font-extrabold text-xl tracking-tighter hidden sm:block">
             ENOVATIVE. — INC
@@ -69,7 +69,7 @@ export function Navigation() {
                 <img 
                   src={logo} 
                   alt="Enovative INC" 
-                  className="h-10 w-auto rounded-sm invert dark:invert-0" 
+                  className="h-10 w-auto rounded-sm" 
                 />
                 <span className="font-extrabold text-xl tracking-tighter">
                   ENOVATIVE. — INC
@@ -91,19 +91,17 @@ export function Navigation() {
                     <a 
                       key={link.label} 
                       href={link.href} 
-                      className="text-xs font-bold tracking-widest hover-teal"
+                      className="text-xs font-bold tracking-widest no-hover-teal hover:text-primary transition-colors"
                     >
                       {link.label}
                     </a>
                   ))}
                 </div>
-                <p className="text-2xl md:text-3xl max-w-md font-medium leading-tight tracking-tight">
-                  We work globally, think boldly, and design with intent. 
-                  From brand strategy to identity systems, we collaborate with teams 
-                  to create work that feels sharp, looks right, and actually says something.
+                <p className="text-2xl md:text-3xl max-w-md font-medium leading-tight tracking-tight no-hover-teal">
+                  We partner with founders and business owners who know their work has value but struggle to communicate it clearly. Through strategy, identity, and systems, we help their brands be heard clearly and consistently.
                 </p>
                 <div className="pt-20">
-                  <a href="mailto:create@enovative.inc" className="text-xl md:text-2xl font-bold border-b border-foreground hover-teal flex items-center gap-2 w-fit pb-1">
+                  <a href="mailto:create@enovative.inc" className="text-xl md:text-2xl font-bold border-b border-foreground flex items-center gap-2 w-fit pb-1 no-hover-teal hover:text-primary hover:border-primary transition-all">
                     create@enovative.inc <ArrowUpRight className="h-6 w-6" />
                   </a>
                 </div>
@@ -117,20 +115,11 @@ export function Navigation() {
                       <Link 
                         key={link.href} 
                         href={link.href}
-                        className="text-4xl md:text-6xl font-extrabold tracking-tighter hover-teal"
+                        className="text-4xl md:text-6xl font-extrabold tracking-tighter"
                       >
                         {link.label}
                       </Link>
                     ))}
-                  </div>
-                </div>
-                
-                <div className="space-y-6">
-                  <span className="text-[10px] font-bold tracking-[0.2em] text-muted-foreground">HOW WE DO IT</span>
-                  <div className="flex flex-col gap-4">
-                    <span className="text-4xl md:text-6xl font-extrabold tracking-tighter opacity-40">Services</span>
-                    <span className="text-4xl md:text-6xl font-extrabold tracking-tighter opacity-40">Systems</span>
-                    <span className="text-4xl md:text-6xl font-extrabold tracking-tighter opacity-40">Studio</span>
                   </div>
                 </div>
               </div>
