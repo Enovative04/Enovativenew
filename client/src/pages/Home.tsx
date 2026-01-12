@@ -54,7 +54,7 @@ export default function Home() {
               </p>
               <ul className="space-y-4 mt-8">
                 {["Data-Driven Strategy", "Minimalist Aesthetics", "Conversion-Focused UX"].map((item) => (
-                  <li key={item} className="flex items-center text-[#F5F5F5] font-medium no-hover-teal">
+                  <li key={item} className="flex items-center font-medium no-hover-teal text-[#1a1a1a]">
                     <div className="w-2 h-2 bg-primary rounded-full mr-4" />
                     {item}
                   </li>
