@@ -127,7 +127,7 @@ export function Navigation() {
             </div>
 
             <div className="mt-auto pt-20 flex justify-between items-end border-t border-border/40 text-[10px] font-bold tracking-widest text-muted-foreground">
-              <span>LOOK LIKE YOU BELONG™</span>
+              <span>BE HEARD CLEARLY™</span>
               <span>ENOVATIVE — INC / BOTSWANA</span>
             </div>
           </motion.div>
