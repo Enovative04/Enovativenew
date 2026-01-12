@@ -47,7 +47,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
               <SectionHeader title="Clarity is Power" subtitle="Our Philosophy" />
-              <p className="text-lg mb-6 leading-relaxed no-hover-teal text-[#f1f0e9]">
+              <p className="text-lg mb-6 leading-relaxed no-hover-teal text-[#1a1a1a]">
                 In a saturated market, the clearest message wins. We don't just design pretty websites; we build strategic systems that communicate your value instantly.
               </p>
               <ul className="space-y-4 mt-8">
