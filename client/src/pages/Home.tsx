@@ -22,9 +22,7 @@ export default function Home() {
             <h1 className="text-6xl md:text-8xl font-display font-bold leading-[1.1] mb-8 text-foreground">
               Be Heard <span className="italic text-[#0b817b]">Clearly.</span>
             </h1>
-            <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-2xl mb-10">
-              We help ambitious brands cut through the noise with clarity, credibility, and consistency.
-            </p>
+            <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-2xl mb-10">If your business is not being chosen, it's not because you are bad. It's because people are not hearing you clearly.</p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact">
                 <button className="px-8 py-4 bg-primary text-white rounded-full font-semibold text-lg hover:bg-primary/90 transition-all shadow-lg shadow-primary/25 hover:shadow-xl hover:-translate-y-0.5">
