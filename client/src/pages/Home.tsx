@@ -13,7 +13,7 @@ export default function Home() {
     <div className="min-h-screen bg-background font-sans text-foreground">
       <Navigation />
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6 overflow-hidden">
+      <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6 overflow-hidden text-[#f0f0e8]">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="max-w-4xl animate-fade-in">
             <span className="text-primary font-semibold tracking-wider uppercase mb-6 block">
