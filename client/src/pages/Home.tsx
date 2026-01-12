@@ -145,12 +145,12 @@ export default function Home() {
         </div>
       </section>
       {/* CTA Section */}
-      <section className="py-32 text-center px-6 text-[#1a1a1a] bg-[#f0efe7]">
+      <section className="py-32 text-center px-6 text-[#1a1a1a] dark:text-foreground bg-[#f0efe7] dark:bg-card">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-6 text-[#1a1a1a]">
+          <h2 className="text-4xl md:text-5xl font-display font-bold mb-6 text-[#1a1a1a] dark:text-foreground">
             Ready to define your brand?
           </h2>
-          <p className="text-xl text-gray-400 mb-10 leading-relaxed">
+          <p className="text-xl text-gray-400 mb-10 leading-relaxed dark:text-muted-foreground">
             Let's build a system that turns your vision into a market-leading reality.
           </p>
           <Link href="/contact">
