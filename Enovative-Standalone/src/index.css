@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light mode colors */
+  --background: #f2f0e9;
+  --foreground: #141414;
+  --card: #ffffff;
+  --card-foreground: #141414;
+  --primary: #00b3b3;
+  --primary-foreground: #ffffff;
+  --muted: #e8e6df;
+  --muted-foreground: #6b6b6b;
+  --border: #d4d2cb;
+}
+
+.dark {
+  /* Dark mode colors */
+  --background: #141414;
+  --foreground: #f2f0e9;
+  --card: #1f1f1f;
+  --card-foreground: #f2f0e9;
+  --primary: #00b3b3;
+  --primary-foreground: #ffffff;
+  --muted: #2a2a2a;
+  --muted-foreground: #a0a0a0;
+  --border: #333333;
+}
+
+* {
+  transition-property: background-color, border-color, color;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
+}
+
+@layer base {
+  * {
+    letter-spacing: -0.04em;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    /* Extra Bold */
+  }
+
+  .font-display {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    /* Extra Bold */
+  }
+
+  .font-semibold {
+    font-weight: 600;
+    /* Semi Bold for subheadings */
+  }
+}
