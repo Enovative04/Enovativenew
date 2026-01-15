@@ -26,7 +26,9 @@ function AppRoutes() {
 }
 
 function App() {
-    // Determine base path for routing
+    // Determine base path for routing based on environment
+    // When running locally this is "/"
+    // When on GitHub Pages this becomes "/Enovativenew/"
     const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
     return (
