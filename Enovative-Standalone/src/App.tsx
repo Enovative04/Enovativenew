@@ -1,4 +1,4 @@
-import { Switch, Route } from "wouter";
+import { Router as WouterRouter, Switch, Route } from "wouter";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Insights from "@/pages/Insights";
@@ -10,7 +10,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { ThemeProvider } from "@/lib/ThemeProvider";
 
-function Router() {
+function AppRoutes() {
     return (
         <Switch>
             <Route path="/" component={Home} />
@@ -26,15 +26,20 @@ function Router() {
 }
 
 function App() {
+    // Determine base path for routing
+    const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
     return (
         <ThemeProvider defaultTheme="light">
-            <div className="min-h-screen flex flex-col">
-                <Navigation />
-                <main className="flex-1">
-                    <Router />
-                </main>
-                <Footer />
-            </div>
+            <WouterRouter base={base}>
+                <div className="min-h-screen flex flex-col">
+                    <Navigation />
+                    <main className="flex-1">
+                        <AppRoutes />
+                    </main>
+                    <Footer />
+                </div>
+            </WouterRouter>
         </ThemeProvider>
     );
 }
